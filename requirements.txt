@@ -1,0 +1,14 @@
+streamlit
+leafmap
+streamlit-folium
+folium
+geopandas
+pyogrio
+shapely
+pyproj
+rasterio
+pystac-client
+plotly
+pandas
+numpy
+scipy
